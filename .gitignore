@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PyCharm
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Model artifacts
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+*.tflite
+
+# Large generated data / outputs
+*.npy
+*.npz
+*.pkl
+*.joblib
+
+# Project folders you likely do not want on GitHub
+data/
+datasets/
+outputs/
+results/
+checkpoints/
